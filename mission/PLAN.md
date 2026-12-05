@@ -33,3 +33,4 @@
 | Week | Blocks done / target | Finished | Sleep avg | Notes |
 |------|----------------------|----------|-----------|-------|
 | 1 (Nov 22–28) | 0 / 7 | Nothing | not logged | Grade F. No log entries, no replies. Backlog unchanged. |
+| 2 (Nov 29–Dec 5) | 0 / 7 | Nothing | not logged | Grade F. 14 days, no log entries, no replies. |
