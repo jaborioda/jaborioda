@@ -34,3 +34,4 @@
 |------|----------------------|----------|-----------|-------|
 | 1 (Nov 22–28) | 0 / 7 | Nothing | not logged | Grade F. No log entries, no replies. Backlog unchanged. |
 | 2 (Nov 29–Dec 5) | 0 / 7 | Nothing | not logged | Grade F. 14 days, no log entries, no replies. |
+| 3 (Dec 6–12) | 0 / 7 | Nothing | not logged | Grade F. One check-in (Dec 7), no tasks done. Schedule paused after this review. |
