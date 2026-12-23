@@ -1,0 +1,51 @@
+{
+  "style": "still-water",
+  "name": "pnos",
+  "alt": "pnos: DevOps and cloud. AWS, Terraform, Ansible, Jenkins, SonarQube, Nexus, Docker, Kubernetes, Java.",
+
+  "sections": [
+    {
+      "title": "pnos@github",
+      "rows": [
+        ["Focus", "DevOps and cloud"],
+        ["Based in", ""],
+        ["Learning now", ""]
+      ]
+    },
+    {
+      "title": "Stack",
+      "rows": [
+        ["Cloud", "AWS"],
+        ["Infrastructure", "Terraform, Ansible"],
+        ["Pipelines", "Jenkins, SonarQube, Nexus"],
+        ["Containers", "Docker, Kubernetes"],
+        ["Languages", "Java, HTML, CSS"]
+      ]
+    },
+    {
+      "title": "Elsewhere",
+      "rows": [
+        ["Web", "pnostech.com"],
+        ["LinkedIn", ""],
+        ["Off the clock", ""]
+      ]
+    }
+  ],
+
+  "pipeline": [
+    ["Code", "GitHub"],
+    ["Build", "Maven"],
+    ["Gate", "SonarQube"],
+    ["Store", "Nexus"],
+    ["Deploy", "Kubernetes"],
+    ["Notify", "Slack"]
+  ],
+
+  "art_colors": [
+    ["leaf", 1, 8],
+    ["wood", 9, 14],
+    ["moss", 15, 16],
+    ["line", 17, 17],
+    ["water", 18, 28]
+  ]
+}
