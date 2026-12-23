@@ -49,13 +49,14 @@ def still_water(p, c):
     h = max(h, total + 72)  # the card grows as you add rows
 
     art = (HERE / "art.txt").read_text().rstrip("\n").split("\n")
-    size, lead = 13, 14.6
+    size = min(13, 345 / CW / max(map(len, art)))  # always fits the left column
+    lead = size * 1.12
     top = (h - lead * len(art)) / 2 + size
     for i, line in enumerate(art):
         ink = next((k for k, a, b in p["art_colors"] if a <= i + 1 <= b), "mute")
         pad = len(line) - len(line.lstrip())
-        cls = f' class="w" style="animation-delay:-{i * 0.55:.2f}s"' if ink == "water" else ""
-        out.append(text(30 + pad * size * CW, top + i * lead, line.strip(), c[ink], size, fit=True, extra=cls))
+        cls = f' class="w" style="animation-delay:-{i * 0.3:.2f}s"' if ink == "water" else ""
+        out.append(text(28 + pad * size * CW, top + i * lead, line.strip(), c[ink], size, fit=True, extra=cls))
 
     y = (h - total) / 2 + 14
     for i, (title, rows) in enumerate(sections):
